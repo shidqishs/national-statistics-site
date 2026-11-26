@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Statistik Indonesia — Portal Data Nasional</title>
+<meta name="description" content="Portal data nasional Indonesia: penduduk, ekonomi, daerah, dan harga. Angka resmi BPS 2024.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2716%27 fill=%27%23b3261e%27/%3E%3Crect y=%2716%27 width=%2732%27 height=%2716%27 fill=%27%23ffffff%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body data-page="home">
+<header class="topbar"><div class="topbar-inner">
+  <a class="brand" href="index.html"><span class="brand-mark">ID</span><span><span class="brand-name">Statistik Indonesia</span><br><span class="brand-sub">PORTAL DATA NASIONAL</span></span></a>
+  <div class="tagline"><b>Data resmi BPS</b><br>Diperbarui November 2025</div>
+</div></header>
+<nav class="mainnav"><div class="mainnav-inner">
+  <a href="index.html" aria-current="page">Beranda</a>
+  <a href="ekonomi.html">Ekonomi</a>
+  <a href="penduduk.html">Penduduk</a>
+  <a href="daerah.html">Daerah</a>
+  <a href="harga.html">Harga</a>
+  <span class="nav-right">38 provinsi &middot; 280+ indikator</span>
+</div></nav>
+<main class="wrap">
+  <div class="page-head">
+    <h1>Indonesia dalam angka</h1>
+    <p>Angka-angka utama Indonesia — penduduk, ekonomi, kemiskinan, dan pembangunan — dari publikasi Badan Pusat Statistik. Semua angka di halaman ini memakai tahun dan sumber yang tercantum.</p>
+  </div>
+
+  <section class="grid kpis" id="kpis" aria-label="Indikator utama"></section>
+
+  <div class="grid two-wide" style="margin-top:16px">
+    <section class="card">
+      <h2>Pertumbuhan ekonomi, 2015–2024</h2>
+      <p class="lede">PDB tumbuh 5,03% pada 2024. Kontraksi 2020 adalah dampak pandemi COVID-19.</p>
+      <div id="chart-gdp"></div>
+      <p class="src">Sumber: BPS, Pertumbuhan Ekonomi Indonesia 2024.</p>
+    </section>
+    <section class="card">
+      <h2>Rilis terbaru</h2>
+      <p class="lede">Publikasi dan berita resmi statistik yang baru terbit.</p>
+      <ul class="news-list" id="releases"></ul>
+      <p class="note">Judul diringkas dari rilis BPS; angka lengkap ada di halaman terkait.</p>
+    </section>
+  </div>
+
+  <div class="grid two" style="margin-top:16px">
+    <section class="card">
+      <h2>Inflasi tahunan, 2015–2024</h2>
+      <p class="lede">Inflasi Desember 2024 sebesar 1,57% — terendah dalam satu dekade.</p>
+      <div id="chart-inflation"></div>
+      <p class="src">Sumber: BPS, Indeks Harga Konsumen.</p>
+    </section>
+    <section class="card">
+      <h2>Provinsi terpadat</h2>
+      <p class="lede">Enam provinsi dengan penduduk terbanyak, 2024 (juta jiwa).</p>
+      <div id="chart-top-prov"></div>
+      <p class="src">Sumber: BPS 2024. <a href="daerah.html">Lihat semua 38 provinsi &rarr;</a></p>
+    </section>
+  </div>
+
+  <div class="callout" style="margin-top:16px">
+    <b>Cara membaca portal ini.</b> Setiap angka mencantumkan tahun rujukannya. Angka provinsi
+    dibulatkan dari publikasi BPS; angka nasional memakai nilai resmi yang dipublikasikan.
+    Semua halaman bisa dibuka tanpa internet — data tersimpan di dalam situs ini.
+  </div>
+
+  <section style="margin-top:16px">
+    <h2 style="color:#0b3550;margin:0 0 10px">Jelajahi berdasarkan topik</h2>
+    <div class="quick-links">
+      <a href="ekonomi.html"><b>Ekonomi</b><span>PDB, perdagangan, dan ekspor 2015–2024</span></a>
+      <a href="penduduk.html"><b>Penduduk</b><span>Piramida usia dan sebaran penduduk</span></a>
+      <a href="daerah.html"><b>Daerah</b><span>Peta 38 provinsi dan tingkat kemiskinan</span></a>
+      <a href="harga.html"><b>Harga</b><span>Inflasi, harga pangan, dan kalkulator daya beli</span></a>
+    </div>
+  </section>
+</main>
+<footer class="site"><div class="foot-inner">
+  <div><h4>Statistik Indonesia</h4>
+  Portal data nasional yang disusun dari publikasi Badan Pusat Statistik (BPS). Situs ini
+  bukan situs resmi BPS; angka-angka di sini diringkas dan dibulatkan dari publikasi BPS
+  untuk keperluan eksplorasi. Periksa publikasi asli BPS untuk angka resmi.</div>
+  <div><h4>Topik</h4><ul>
+    <li><a href="ekonomi.html">Ekonomi</a></li><li><a href="penduduk.html">Penduduk</a></li>
+    <li><a href="daerah.html">Daerah</a></li><li><a href="harga.html">Harga</a></li></ul></div>
+  <div><h4>Metodologi</h4><ul>
+    <li>Tahun rujukan tercantum di tiap angka</li><li>Angka provinsi dibulatkan</li>
+    <li>Tidak ada data yang diambil dari internet</li></ul></div>
+</div></footer>
+</body>
+</html>

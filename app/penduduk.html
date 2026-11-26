@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Penduduk — Statistik Indonesia</title>
+<meta name="description" content="Jumlah penduduk, piramida usia, dan sebaran penduduk Indonesia 2015–2024.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2716%27 fill=%27%23b3261e%27/%3E%3Crect y=%2716%27 width=%2732%27 height=%2716%27 fill=%27%23ffffff%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body data-page="population">
+<header class="topbar"><div class="topbar-inner">
+  <a class="brand" href="index.html"><span class="brand-mark">ID</span><span><span class="brand-name">Statistik Indonesia</span><br><span class="brand-sub">PORTAL DATA NASIONAL</span></span></a>
+  <div class="tagline"><b>Data resmi BPS</b><br>Diperbarui November 2025</div>
+</div></header>
+<nav class="mainnav"><div class="mainnav-inner">
+  <a href="index.html">Beranda</a>
+  <a href="ekonomi.html">Ekonomi</a>
+  <a href="penduduk.html" aria-current="page">Penduduk</a>
+  <a href="daerah.html">Daerah</a>
+  <a href="harga.html">Harga</a>
+  <span class="nav-right">38 provinsi &middot; 280+ indikator</span>
+</div></nav>
+<main class="wrap">
+  <div class="page-head">
+    <div class="crumbs"><a href="index.html">Beranda</a> / Penduduk</div>
+    <h1>Penduduk</h1>
+    <p>Indonesia berpenduduk 283,5 juta jiwa pada 2024 — terbanyak keempat di dunia. Lebih dari separuh tinggal di Pulau Jawa.</p>
+  </div>
+
+  <section class="grid kpis" id="kpis" aria-label="Indikator penduduk"></section>
+
+  <div class="grid two-wide" style="margin-top:16px">
+    <section class="card">
+      <h2>Piramida penduduk 2024</h2>
+      <p class="lede">Juta jiwa per kelompok umur. Bentuk piramida yang melebar di usia muda menandai bonus demografi.</p>
+      <div id="chart-pyramid"></div>
+      <p class="src">Sumber: BPS, Proyeksi Penduduk 2024 (dibulatkan).</p>
+    </section>
+    <section class="card">
+      <h2>Jumlah penduduk, 2015–2024</h2>
+      <p class="lede">Juta jiwa. Laju tumbuh melambat dari 1,25% per tahun (2010–2020) menjadi 0,84%.</p>
+      <div id="chart-pop"></div>
+      <p class="src">Sumber: BPS, Sensus Penduduk dan proyeksi.</p>
+    </section>
+  </div>
+
+  <div class="grid two" style="margin-top:16px">
+    <section class="card">
+      <h2>Provinsi terpadat</h2>
+      <p class="lede">Delapan provinsi dengan penduduk terbanyak, 2024 (juta jiwa).</p>
+      <div id="chart-top-prov"></div>
+      <p class="src">Sumber: BPS 2024. <a href="daerah.html">Lihat peta 38 provinsi &rarr;</a></p>
+    </section>
+    <section class="card">
+      <h2>Penduduk menurut kelompok umur, 2024</h2>
+      <p class="lede">Juta jiwa per kelompok umur lima tahunan.</p>
+      <div class="table-scroll"><table class="data">
+        <thead><tr><th>Kelompok umur</th><th class="num">Laki-laki</th><th class="num">Perempuan</th><th class="num">Jumlah</th></tr></thead>
+        <tbody id="age-table"></tbody>
+      </table></div>
+      <p class="src">Sumber: BPS 2024 (dibulatkan).</p>
+    </section>
+  </div>
+</main>
+<footer class="site"><div class="foot-inner">
+  <div><h4>Statistik Indonesia</h4>
+  Portal data nasional yang disusun dari publikasi Badan Pusat Statistik (BPS). Situs ini
+  bukan situs resmi BPS; angka-angka di sini diringkas dan dibulatkan dari publikasi BPS
+  untuk keperluan eksplorasi.</div>
+  <div><h4>Topik</h4><ul>
+    <li><a href="ekonomi.html">Ekonomi</a></li><li><a href="penduduk.html">Penduduk</a></li>
+    <li><a href="daerah.html">Daerah</a></li><li><a href="harga.html">Harga</a></li></ul></div>
+  <div><h4>Metodologi</h4><ul>
+    <li>Tahun rujukan tercantum di tiap angka</li><li>Angka provinsi dibulatkan</li>
+    <li>Tidak ada data yang diambil dari internet</li></ul></div>
+</div></footer>
+</body>
+</html>

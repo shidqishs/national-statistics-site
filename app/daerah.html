@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daerah — Statistik Indonesia</title>
+<meta name="description" content="Peta 38 provinsi Indonesia: penduduk dan tingkat kemiskinan per provinsi, 2024.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2716%27 fill=%27%23b3261e%27/%3E%3Crect y=%2716%27 width=%2732%27 height=%2716%27 fill=%27%23ffffff%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body data-page="regions">
+<header class="topbar"><div class="topbar-inner">
+  <a class="brand" href="index.html"><span class="brand-mark">ID</span><span><span class="brand-name">Statistik Indonesia</span><br><span class="brand-sub">PORTAL DATA NASIONAL</span></span></a>
+  <div class="tagline"><b>Data resmi BPS</b><br>Diperbarui November 2025</div>
+</div></header>
+<nav class="mainnav"><div class="mainnav-inner">
+  <a href="index.html">Beranda</a>
+  <a href="ekonomi.html">Ekonomi</a>
+  <a href="penduduk.html">Penduduk</a>
+  <a href="daerah.html" aria-current="page">Daerah</a>
+  <a href="harga.html">Harga</a>
+  <span class="nav-right">38 provinsi &middot; 280+ indikator</span>
+</div></nav>
+<main class="wrap">
+  <div class="page-head">
+    <div class="crumbs"><a href="index.html">Beranda</a> / Daerah</div>
+    <h1>Daerah: 38 provinsi</h1>
+    <p>Klik sebuah provinsi pada peta untuk melihat datanya. Warna peta menunjukkan tingkat kemiskinan September 2024 — makin gelap, makin tinggi. Rata-rata nasional: 8,57%.</p>
+  </div>
+
+  <section class="card">
+    <div class="map-wrap">
+      <div>
+        <h2>Peta kemiskinan per provinsi</h2>
+        <p class="lede">Tingkat kemiskinan September 2024 (%), per provinsi.</p>
+        <svg id="map-svg" class="chart" role="img" aria-label="Peta provinsi Indonesia"></svg>
+        <div class="scale-key" id="scale-key" style="margin-top:8px"></div>
+      </div>
+      <aside class="card detail-panel" id="prov-detail" aria-live="polite" style="background:var(--soft)"></aside>
+    </div>
+    <p class="src">Sumber: BPS 2024. Peta skematis: tiap kotak adalah satu provinsi, disusun mengikuti letak geografisnya. Angka dibulatkan.</p>
+  </section>
+
+  <section class="card" style="margin-top:16px">
+    <h2>Semua provinsi</h2>
+    <p class="lede" id="prov-count">38 provinsi ditampilkan dari 38</p>
+    <div class="controls">
+      <label for="island-filter">Pulau:</label>
+      <select id="island-filter"></select>
+      <span style="font-size:13px;font-weight:700;color:#0b3550">Urutkan:</span>
+      <div class="tabs" role="group" aria-label="Urutkan tabel">
+        <button type="button" data-sort="pop" aria-pressed="true">Penduduk terbanyak</button>
+        <button type="button" data-sort="poverty" aria-pressed="false">Kemiskinan tertinggi</button>
+        <button type="button" data-sort="name" aria-pressed="false">Nama A–Z</button>
+      </div>
+    </div>
+    <div class="table-scroll"><table class="data">
+      <thead><tr><th class="num">#</th><th>Provinsi</th><th>Pulau</th><th class="num">Penduduk (juta)</th><th class="num">Kemiskinan (%)</th></tr></thead>
+      <tbody id="prov-table"></tbody>
+    </table></div>
+    <p class="src">Sumber: BPS 2024. Penduduk dan kemiskinan dibulatkan.</p>
+  </section>
+</main>
+<footer class="site"><div class="foot-inner">
+  <div><h4>Statistik Indonesia</h4>
+  Portal data nasional yang disusun dari publikasi Badan Pusat Statistik (BPS). Situs ini
+  bukan situs resmi BPS; angka-angka di sini diringkas dan dibulatkan dari publikasi BPS
+  untuk keperluan eksplorasi.</div>
+  <div><h4>Topik</h4><ul>
+    <li><a href="ekonomi.html">Ekonomi</a></li><li><a href="penduduk.html">Penduduk</a></li>
+    <li><a href="daerah.html">Daerah</a></li><li><a href="harga.html">Harga</a></li></ul></div>
+  <div><h4>Metodologi</h4><ul>
+    <li>Tahun rujukan tercantum di tiap angka</li><li>Angka provinsi dibulatkan</li>
+    <li>Tidak ada data yang diambil dari internet</li></ul></div>
+</div></footer>
+</body>
+</html>

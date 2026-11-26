@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ekonomi — Statistik Indonesia</title>
+<meta name="description" content="Pertumbuhan ekonomi, PDB, ekspor-impor, dan neraca perdagangan Indonesia 2015–2024.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2716%27 fill=%27%23b3261e%27/%3E%3Crect y=%2716%27 width=%2732%27 height=%2716%27 fill=%27%23ffffff%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body data-page="economy">
+<header class="topbar"><div class="topbar-inner">
+  <a class="brand" href="index.html"><span class="brand-mark">ID</span><span><span class="brand-name">Statistik Indonesia</span><br><span class="brand-sub">PORTAL DATA NASIONAL</span></span></a>
+  <div class="tagline"><b>Data resmi BPS</b><br>Diperbarui November 2025</div>
+</div></header>
+<nav class="mainnav"><div class="mainnav-inner">
+  <a href="index.html">Beranda</a>
+  <a href="ekonomi.html" aria-current="page">Ekonomi</a>
+  <a href="penduduk.html">Penduduk</a>
+  <a href="daerah.html">Daerah</a>
+  <a href="harga.html">Harga</a>
+  <span class="nav-right">38 provinsi &middot; 280+ indikator</span>
+</div></nav>
+<main class="wrap">
+  <div class="page-head">
+    <div class="crumbs"><a href="index.html">Beranda</a> / Ekonomi</div>
+    <h1>Ekonomi</h1>
+    <p>Pertumbuhan, PDB, dan perdagangan luar negeri Indonesia 2015–2024. Ekonomi tumbuh 5,03% pada 2024 dengan PDB nominal Rp22.139 triliun.</p>
+  </div>
+
+  <section class="grid kpis" id="kpis" aria-label="Indikator ekonomi"></section>
+
+  <div class="grid two" style="margin-top:16px">
+    <section class="card">
+      <h2>Pertumbuhan ekonomi, 2015–2024</h2>
+      <p class="lede">Persen per tahun (y-on-y). Kontraksi 2020 adalah dampak pandemi.</p>
+      <div id="chart-gdp"></div>
+      <p class="src">Sumber: BPS, Pertumbuhan Ekonomi Indonesia.</p>
+    </section>
+    <section class="card">
+      <h2>Komposisi ekspor 2024</h2>
+      <p class="lede">Pangsa perkiraan dari total ekspor US$264,7 miliar.</p>
+      <div id="chart-donut"></div>
+      <div class="legend" id="donut-legend"></div>
+      <p class="src">Sumber: BPS, Statistik Perdagangan Luar Negeri 2024.</p>
+    </section>
+  </div>
+
+  <div class="grid two" style="margin-top:16px">
+    <section class="card">
+      <h2>Ekspor, 2015–2024</h2>
+      <p class="lede">Nilai ekspor dalam miliar dolar AS.</p>
+      <div id="chart-exports"></div>
+      <p class="src">Sumber: BPS.</p>
+    </section>
+    <section class="card">
+      <h2>Impor, 2015–2024</h2>
+      <p class="lede">Nilai impor dalam miliar dolar AS.</p>
+      <div id="chart-imports"></div>
+      <p class="src">Sumber: BPS.</p>
+    </section>
+  </div>
+
+  <section class="card" style="margin-top:16px">
+    <h2>Neraca perdagangan dan pertumbuhan</h2>
+    <p class="lede">Ekspor, impor, dan surplus perdagangan (miliar US$), beserta pertumbuhan PDB. Baris 2024 ditandai.</p>
+    <div class="table-scroll"><table class="data">
+      <thead><tr><th>Tahun</th><th class="num">Ekspor</th><th class="num">Impor</th><th class="num">Surplus</th><th class="num">Pertumbuhan PDB</th></tr></thead>
+      <tbody id="trade-table"></tbody>
+    </table></div>
+    <p class="src">Sumber: BPS. Surplus = ekspor − impor.</p>
+  </section>
+</main>
+<footer class="site"><div class="foot-inner">
+  <div><h4>Statistik Indonesia</h4>
+  Portal data nasional yang disusun dari publikasi Badan Pusat Statistik (BPS). Situs ini
+  bukan situs resmi BPS; angka-angka di sini diringkas dan dibulatkan dari publikasi BPS
+  untuk keperluan eksplorasi.</div>
+  <div><h4>Topik</h4><ul>
+    <li><a href="ekonomi.html">Ekonomi</a></li><li><a href="penduduk.html">Penduduk</a></li>
+    <li><a href="daerah.html">Daerah</a></li><li><a href="harga.html">Harga</a></li></ul></div>
+  <div><h4>Metodologi</h4><ul>
+    <li>Tahun rujukan tercantum di tiap angka</li><li>Angka provinsi dibulatkan</li>
+    <li>Tidak ada data yang diambil dari internet</li></ul></div>
+</div></footer>
+</body>
+</html>

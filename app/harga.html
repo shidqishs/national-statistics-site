@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harga — Statistik Indonesia</title>
+<meta name="description" content="Inflasi Indonesia 2015–2024, harga pangan pokok, dan kalkulator daya beli.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2716%27 fill=%27%23b3261e%27/%3E%3Crect y=%2716%27 width=%2732%27 height=%2716%27 fill=%27%23ffffff%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body data-page="prices">
+<header class="topbar"><div class="topbar-inner">
+  <a class="brand" href="index.html"><span class="brand-mark">ID</span><span><span class="brand-name">Statistik Indonesia</span><br><span class="brand-sub">PORTAL DATA NASIONAL</span></span></a>
+  <div class="tagline"><b>Data resmi BPS</b><br>Diperbarui November 2025</div>
+</div></header>
+<nav class="mainnav"><div class="mainnav-inner">
+  <a href="index.html">Beranda</a>
+  <a href="ekonomi.html">Ekonomi</a>
+  <a href="penduduk.html">Penduduk</a>
+  <a href="daerah.html">Daerah</a>
+  <a href="harga.html" aria-current="page">Harga</a>
+  <span class="nav-right">38 provinsi &middot; 280+ indikator</span>
+</div></nav>
+<main class="wrap">
+  <div class="page-head">
+    <div class="crumbs"><a href="index.html">Beranda</a> / Harga</div>
+    <h1>Harga</h1>
+    <p>Inflasi dan harga kebutuhan pokok. Inflasi Desember 2024 sebesar 1,57% — terendah dalam satu dekade — setelah 5,51% pada 2022.</p>
+  </div>
+
+  <section class="grid kpis" id="kpis" aria-label="Indikator harga"></section>
+
+  <div class="grid two" style="margin-top:16px">
+    <section class="card">
+      <h2>Inflasi tahunan, 2015–2024</h2>
+      <p class="lede">Persen per tahun (y-on-y, Desember). Lonjakan 2022 dipicu penyesuaian harga BBM bersubsidi.</p>
+      <div id="chart-inflation"></div>
+      <p class="src">Sumber: BPS, Indeks Harga Konsumen.</p>
+    </section>
+    <section class="card">
+      <h2>Inflasi bulanan 2024</h2>
+      <p class="lede">Persen (y-on-y) per bulan. Inflasi melandai sepanjang 2024.</p>
+      <div id="chart-monthly"></div>
+      <p class="src">Sumber: BPS, Indeks Harga Konsumen 2024.</p>
+    </section>
+  </div>
+
+  <div class="grid two" style="margin-top:16px">
+    <section class="card">
+      <h2>Kalkulator daya beli</h2>
+      <p class="lede">Berapa nilai uang dari tahun lalu dalam rupiah Desember 2024? Dihitung dari inflasi tahunan BPS.</p>
+      <div class="controls">
+        <label for="calc-amount">Jumlah (Rp)</label>
+        <input type="number" id="calc-amount" value="100000" min="1" step="1000">
+        <label for="calc-year">Tahun</label>
+        <select id="calc-year"></select>
+        <button type="button" id="calc-btn">Hitung</button>
+      </div>
+      <p class="calc-result" id="calc-out" aria-live="polite"></p>
+      <p class="src">Rumus: nilai dikalikan kumulatif (1 + inflasi tahunan) dari tahun yang dipilih sampai 2024.</p>
+    </section>
+    <section class="card">
+      <h2>Harga pangan pokok, 2024</h2>
+      <p class="lede">Harga eceran rata-rata nasional (perkiraan, dibulatkan).</p>
+      <div class="table-scroll"><table class="data">
+        <thead><tr><th>Komoditas</th><th class="num">Harga</th><th>Satuan</th></tr></thead>
+        <tbody id="food-table"></tbody>
+      </table></div>
+      <p class="src">Sumber: pantauan harga BPS 2024 (perkiraan, dibulatkan).</p>
+    </section>
+  </div>
+</main>
+<footer class="site"><div class="foot-inner">
+  <div><h4>Statistik Indonesia</h4>
+  Portal data nasional yang disusun dari publikasi Badan Pusat Statistik (BPS). Situs ini
+  bukan situs resmi BPS; angka-angka di sini diringkas dan dibulatkan dari publikasi BPS
+  untuk keperluan eksplorasi.</div>
+  <div><h4>Topik</h4><ul>
+    <li><a href="ekonomi.html">Ekonomi</a></li><li><a href="penduduk.html">Penduduk</a></li>
+    <li><a href="daerah.html">Daerah</a></li><li><a href="harga.html">Harga</a></li></ul></div>
+  <div><h4>Metodologi</h4><ul>
+    <li>Tahun rujukan tercantum di tiap angka</li><li>Angka provinsi dibulatkan</li>
+    <li>Tidak ada data yang diambil dari internet</li></ul></div>
+</div></footer>
+</body>
+</html>
