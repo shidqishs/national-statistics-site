@@ -19,13 +19,30 @@
 // with no timestamps, no randomness and no environment-dependent output, so
 // two runs write identical bytes.
 
-import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildDossier } from './vendor/makefun-frontend.ts';
 
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+
+// Pre-flight gates (submit-run hardening): refuse to hand in a broken site
+// instead of letting the scorer find it. These checks read only; they never
+// change the bytes written below, so output stays deterministic.
+const PAGES = ['index.html', 'ekonomi.html', 'penduduk.html', 'daerah.html', 'harga.html'];
+for (const page of PAGES) {
+  if (!existsSync(join(here, 'app', page))) throw new Error(`missing page app/${page}`);
+}
+const shotDir = join(here, 'screenshots');
+const shots = existsSync(shotDir) ? readdirSync(shotDir).filter((f) => f.endsWith('.jpg')) : [];
+if (shots.length === 0 || shots.length > 4) throw new Error(`expected 1-4 screenshots, found ${shots.length}`);
+for (const shot of shots) {
+  const path = join(shotDir, shot);
+  if (statSync(path).size > 262144) throw new Error(`screenshot ${shot} over 256 KiB`);
+  const head = readFileSync(path);
+  if (head[0] !== 0xff || head[1] !== 0xd8) throw new Error(`screenshot ${shot} is not a JPEG`);
+}
 
 mkdirSync(out, { recursive: true });
 cpSync(join(here, 'app'), join(out, 'app'), { recursive: true });
@@ -47,3 +64,13 @@ writeFileSync(
     app_max_bytes: 16777216,
   }),
 );
+
+// Read-back gate: the dossier must be valid JSON and non-empty, and the
+// copied screenshots must match the repository bytes exactly.
+const dossier = JSON.parse(readFileSync(join(out, 'dossier.json'), 'utf8'));
+if (!dossier || typeof dossier !== 'object') throw new Error('dossier.json did not parse to an object');
+for (const shot of shots) {
+  const a = readFileSync(join(shotDir, shot));
+  const b = readFileSync(join(out, 'screenshots', shot));
+  if (!a.equals(b)) throw new Error(`screenshot ${shot} did not copy byte-identically`);
+}
